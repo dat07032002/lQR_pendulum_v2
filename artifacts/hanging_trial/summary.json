@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "initial_angle_deg": 180.0,
+  "initial_pole_rate_rad_s": 0.0,
+  "initial_arm_deg": 0.0,
+  "initial_arm_rate_rad_s": 0.0,
+  "dynamics_seed": null,
+  "dynamics_factors": null,
+  "duration_s": 8.000000000001005,
+  "capture_time_s": 0.3000000000000002,
+  "final_mode": "mpc_balance",
+  "final_balance_occupancy": 1.0,
+  "final_theta_rms_deg": 1.6117506717818495,
+  "final_theta_p95_deg": 2.0768622636811496,
+  "max_abs_arm_deg": 256.41965951325227,
+  "voltage_rms_v": 1.0018137134880447,
+  "voltage_saturation_fraction": 0.005,
+  "mode_switches": 1,
+  "mpc_solve_mean_ms": 3.8234789883237643,
+  "mpc_solve_p99_ms": 5.196250000017239
+}

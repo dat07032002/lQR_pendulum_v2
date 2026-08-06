@@ -1,0 +1,8 @@
+{
+  "episodes": 12,
+  "successes": 12,
+  "success_rate": 1.0,
+  "worst_max_abs_arm_deg": 256.41965951325227,
+  "worst_final_theta_rms_deg": 1.6710790792144887,
+  "worst_mpc_solve_p99_ms": 5.288069999915023
+}

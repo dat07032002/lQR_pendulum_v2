@@ -1,0 +1,10 @@
+{
+  "seed": 20260805,
+  "episodes": 20,
+  "successes": 20,
+  "success_rate": 1.0,
+  "worst_max_abs_arm_deg": 269.46021629621777,
+  "worst_final_theta_rms_deg": 1.9790349816435449,
+  "worst_mpc_solve_p99_ms": 4.600795999967889,
+  "failed_episodes": []
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "profile": "sine_two_axis_fast",
+    "success": true,
+    "capture_time_s": 0.6300000000000004,
+    "final_mode": "lqr_balance",
+    "final_vertical_rms_deg": 6.018144969437923,
+    "final_vertical_p95_deg": 9.817934548868788,
+    "final_under_10deg_fraction": 0.972568578553616,
+    "max_abs_arm_deg": 229.7307656373621
+  }
+]
